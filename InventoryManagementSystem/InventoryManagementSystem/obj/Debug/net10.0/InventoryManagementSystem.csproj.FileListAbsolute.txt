@@ -1,0 +1,14 @@
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\bin\Debug\net10.0\InventoryManagementSystem.exe
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\bin\Debug\net10.0\InventoryManagementSystem.deps.json
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\bin\Debug\net10.0\InventoryManagementSystem.runtimeconfig.json
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\bin\Debug\net10.0\InventoryManagementSystem.dll
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\bin\Debug\net10.0\InventoryManagementSystem.pdb
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\net10.0\InventoryManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\net10.0\InventoryManagementSystem.AssemblyInfoInputs.cache
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\net10.0\InventoryManagementSystem.AssemblyInfo.cs
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\net10.0\InventoryManagementSystem.csproj.CoreCompileInputs.cache
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\net10.0\InventoryManagementSystem.dll
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\net10.0\refint\InventoryManagementSystem.dll
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\net10.0\InventoryManagementSystem.pdb
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\net10.0\InventoryManagementSystem.genruntimeconfig.cache
+E:\Software Development Learning\week_6\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\net10.0\ref\InventoryManagementSystem.dll
